@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Plataformas de Streaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Fondo animado -->
+<div class="animated-bg"></div>
+
+<header>
+    <h1>Streaming Hub</h1>
+
+    <!-- Barra de búsqueda -->
+    <input type="text" id="searchInput" placeholder="Buscar plataforma...">
+
+    <!-- Categorías -->
+    <nav>
+        <button onclick="filterCategory('all')">Todas</button>
+        <button onclick="filterCategory('video')">Video</button>
+        <button onclick="filterCategory('music')">Música</button>
+        <button onclick="filterCategory('sports')">Deportes</button>
+    </nav>
+</header>
+
+<!-- Banner animado -->
+<section class="banner">
+    <div class="banner-track">
+        <div class="banner-item">Netflix</div>
+        <div class="banner-item">Spotify</div>
+        <div class="banner-item">Disney+</div>
+        <div class="banner-item">Prime Video</div>
+    </div>
+</section>
+
+<!-- Plataformas -->
+<main id="platforms">
+
+    <div class="card video">
+        <h2>Netflix</h2>
+        <p>Películas y series ilimitadas</p>
+        <button onclick="openModal('netflix')">Ver ficha</button>
+    </div>
+
+    <div class="card music">
+        <h2>Spotify</h2>
+        <p>Música sin anuncios</p>
+        <button onclick="openModal('spotify')">Ver ficha</button>
+    </div>
+
+    <div class="card sports">
+        <h2>ESPN+</h2>
+        <p>Eventos deportivos en vivo</p>
+        <button onclick="openModal('espn')">Ver ficha</button>
+    </div>
+
+</main>
+
+<!-- Modal ficha técnica -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()" class="close">&times;</span>
+        <div id="modal-body"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
